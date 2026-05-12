@@ -1,0 +1,26 @@
+{
+  "locale": "en",
+  "tileSize": 32,
+  "mapW": 48,
+  "mapH": 48,
+  "cameraSpeed": 6,
+  "separationDist": 14,
+  "separationForce": 0.4,
+  "attackCooldown": 30,
+  "gatherTime": 120,
+  "returnDist": 3,
+  "maxGatherersPerTile": 2,
+  "zoomMin": 0.5,
+  "zoomMax": 3,
+  "zoomStep": 0.1,
+  "colors": {
+    "red":    { "primary": "#cc3333", "light": "#ee5555", "dark": "#992222", "minimap": "#f44" },
+    "blue":   { "primary": "#4466ee", "light": "#6688ff", "dark": "#2244aa", "minimap": "#44f" },
+    "green":  { "primary": "#33aa33", "light": "#55cc55", "dark": "#228822", "minimap": "#3a3" },
+    "yellow": { "primary": "#cccc33", "light": "#eeee55", "dark": "#999922", "minimap": "#cc3" },
+    "orange": { "primary": "#cc8833", "light": "#eeaa55", "dark": "#996622", "minimap": "#c83" },
+    "purple": { "primary": "#9933cc", "light": "#bb55ee", "dark": "#772299", "minimap": "#93c" },
+    "white":  { "primary": "#cccccc", "light": "#eeeeee", "dark": "#999999", "minimap": "#ccc" },
+    "black":  { "primary": "#555555", "light": "#777777", "dark": "#333333", "minimap": "#555" }
+  }
+}

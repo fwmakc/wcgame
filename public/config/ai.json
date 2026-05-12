@@ -1,0 +1,20 @@
+{
+  "tickInterval": 60,
+  "maxBarracksPerTH": 2,
+  "barracksNearRadius": 10,
+  "maxBuildersPerSite": 3,
+  "barracksGuardRadius": 2,
+  "minGuardsPerBarracks": 3,
+  "thSearchRadius": 8,
+  "buildSearchRadius": 15,
+  "farmSearchRadius": 15,
+  "resourceSearchRadius": 15,
+  "attackMinArmy": 4,
+  "attackStartFrame": 600,
+  "attackAggroRange": 20,
+  "attackPatrolRange": 15,
+  "peasantMin": 5,
+  "militaryToPeasantRatio": 2,
+  "peasantToMilitaryRatio": 3,
+  "trainQueueMax": 2
+}

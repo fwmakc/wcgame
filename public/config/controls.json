@@ -1,0 +1,9 @@
+{
+  "cameraUp": "KeyW",
+  "cameraDown": "KeyS",
+  "cameraLeft": "KeyA",
+  "cameraRight": "KeyD",
+  "cancel": "Escape",
+  "dumpLog": "KeyL",
+  "settings": "Escape"
+}

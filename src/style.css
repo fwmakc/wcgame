@@ -1,0 +1,25 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;color:#eee;font-family:'Courier New',monospace;overflow:hidden;user-select:none}
+#top-bar{height:32px;background:linear-gradient(180deg,#3a3a5c,#2a2a4c);display:flex;align-items:center;padding:0 12px;gap:24px;font-size:13px;border-bottom:2px solid #4a4a6c}
+.res{display:flex;align-items:center;gap:4px}
+.res-gold{color:#ffd700}.res-wood{color:#c8a832}.res-food{color:#4caf50}
+#main{display:flex;height:calc(100vh - 32px)}
+#viewport{position:relative;flex:1;overflow:hidden;background:#222}
+canvas#gc{display:block}
+#sidebar{width:220px;background:linear-gradient(180deg,#2a2a4c,#1a1a3e);border-left:2px solid #4a4a6c;display:flex;flex-direction:column}
+#mmc{padding:6px}
+canvas#mm{width:208px;height:208px;background:#111;border:1px solid #4a4a6c;image-rendering:pixelated}
+#ip{flex:1;padding:6px;overflow-y:auto;font-size:11px;line-height:1.5}
+#ip h3{color:#ffd700;margin-bottom:4px;font-size:12px}
+#ap{padding:6px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.btn{padding:5px 3px;background:linear-gradient(180deg,#4a4a6c,#3a3a5c);border:1px solid #5a5a7c;color:#ddd;cursor:pointer;font-family:inherit;font-size:10px;text-align:center}
+.btn:hover{background:linear-gradient(180deg,#5a5a7c,#4a4a6c);color:#fff}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.active{border-color:#ffd700;color:#ffd700}
+#msg{position:absolute;top:8px;left:50%;transform:translateX(-50%);color:#ffd700;font-size:13px;text-shadow:1px 1px 4px #000;pointer-events:none;transition:opacity .5s}
+.q{display:flex;flex-wrap:wrap;gap:2px;margin:4px 0}
+.qi{position:relative;background:#3a3a5c;border:1px solid #5a5a7c;padding:2px 4px;font-size:9px;color:#ccc;min-width:40px;text-align:center;overflow:hidden;cursor:pointer}
+.qi:hover{background:#4a4a6c;border-color:#ff6666;color:#ff6666}
+.qi.active{border-color:#ffd700;color:#ffd700}
+.qp{position:absolute;left:0;top:0;bottom:0;background:rgba(255,215,0,.15);pointer-events:none}
+.cancel-btn{grid-column:1/-1;font-size:9px;padding:3px}

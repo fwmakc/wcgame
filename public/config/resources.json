@@ -1,0 +1,12 @@
+{
+  "2": {
+    "carryType": "wood",
+    "gatherAmt": 80,
+    "depleteAmt": 1
+  },
+  "3": {
+    "carryType": "gold",
+    "gatherAmt": 100,
+    "depleteAmt": 100
+  }
+}

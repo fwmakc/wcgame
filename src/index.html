@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WarCraft 2 - Prototype</title>
+<style>${CSS}</style>
+</head>
+<body>
+<div id="top-bar">
+  <div class="res res-gold">Gold: <span id="rg">1000</span></div>
+  <div class="res res-wood">Wood: <span id="rw">500</span></div>
+  <div class="res res-food">Food: <span id="rf">0/0</span></div>
+  <div style="margin-left:auto;color:#888;font-size:11px">WASD scroll | LMB select | RMB command</div>
+</div>
+<div id="main">
+  <div id="viewport">
+    <canvas id="gc"></canvas>
+    <div id="msg"></div>
+  </div>
+  <div id="sidebar">
+    <div id="mmc"><canvas id="mm" width="208" height="208"></canvas></div>
+    <div id="ip"></div>
+    <div id="ap"></div>
+  </div>
+</div>
+<script>${JS}</script>
+</body>
+</html>

@@ -1,0 +1,474 @@
+{
+  "TownHall": {
+    "name": "Town Hall",
+    "hp": 500,
+    "width": 3,
+    "height": 3,
+    "costGold": 0,
+    "costWood": 0,
+    "produces": ["Peasant"],
+    "food": 5,
+    "buildTime": 600,
+    "spriteW": 96,
+    "spriteH": 96,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/townhall_build_red_1.svg"],
+            "blue": ["sprites/townhall_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/townhall_build_red_2.svg"],
+            "blue": ["sprites/townhall_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/townhall_build_red_3.svg"],
+            "blue": ["sprites/townhall_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/townhall_build_red_4.svg"],
+            "blue": ["sprites/townhall_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/townhall_red.svg"],
+            "blue": ["sprites/townhall_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "Barracks": {
+    "name": "Barracks",
+    "hp": 400,
+    "width": 3,
+    "height": 3,
+    "costGold": 500,
+    "costWood": 200,
+    "produces": ["Footman", "Archer"],
+    "food": 0,
+    "buildTime": 450,
+    "spriteW": 96,
+    "spriteH": 96,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/barracks_build_red_1.svg"],
+            "blue": ["sprites/barracks_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/barracks_build_red_2.svg"],
+            "blue": ["sprites/barracks_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/barracks_build_red_3.svg"],
+            "blue": ["sprites/barracks_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/barracks_build_red_4.svg"],
+            "blue": ["sprites/barracks_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/barracks_red.svg"],
+            "blue": ["sprites/barracks_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "Farm": {
+    "name": "Farm",
+    "hp": 200,
+    "width": 2,
+    "height": 2,
+    "costGold": 200,
+    "costWood": 200,
+    "produces": [],
+    "food": 4,
+    "buildTime": 300,
+    "spriteW": 64,
+    "spriteH": 64,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/farm_build_red_1.svg"],
+            "blue": ["sprites/farm_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/farm_build_red_2.svg"],
+            "blue": ["sprites/farm_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/farm_build_red_3.svg"],
+            "blue": ["sprites/farm_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/farm_build_red_4.svg"],
+            "blue": ["sprites/farm_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/farm_red.svg"],
+            "blue": ["sprites/farm_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "Stables": {
+    "name": "Stables",
+    "hp": 500,
+    "width": 3,
+    "height": 3,
+    "costGold": 600,
+    "costWood": 300,
+    "produces": ["Knight"],
+    "food": 0,
+    "buildTime": 500,
+    "spriteW": 96,
+    "spriteH": 96,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/stables_build_red_1.svg"],
+            "blue": ["sprites/stables_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/stables_build_red_2.svg"],
+            "blue": ["sprites/stables_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/stables_build_red_3.svg"],
+            "blue": ["sprites/stables_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/stables_build_red_4.svg"],
+            "blue": ["sprites/stables_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/stables_red.svg"],
+            "blue": ["sprites/stables_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "GreatHall": {
+    "name": "Great Hall",
+    "hp": 500,
+    "width": 3,
+    "height": 3,
+    "costGold": 0,
+    "costWood": 0,
+    "produces": ["Peon"],
+    "food": 5,
+    "buildTime": 600,
+    "spriteW": 96,
+    "spriteH": 96,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/greathall_build_red_1.svg"],
+            "blue": ["sprites/greathall_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/greathall_build_red_2.svg"],
+            "blue": ["sprites/greathall_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/greathall_build_red_3.svg"],
+            "blue": ["sprites/greathall_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/greathall_build_red_4.svg"],
+            "blue": ["sprites/greathall_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/greathall_red.svg"],
+            "blue": ["sprites/greathall_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "OrcBarracks": {
+    "name": "War Mill",
+    "hp": 400,
+    "width": 3,
+    "height": 3,
+    "costGold": 500,
+    "costWood": 200,
+    "produces": ["Grunt", "Spearman"],
+    "food": 0,
+    "buildTime": 450,
+    "spriteW": 96,
+    "spriteH": 96,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/orcbarracks_build_red_1.svg"],
+            "blue": ["sprites/orcbarracks_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/orcbarracks_build_red_2.svg"],
+            "blue": ["sprites/orcbarracks_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/orcbarracks_build_red_3.svg"],
+            "blue": ["sprites/orcbarracks_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/orcbarracks_build_red_4.svg"],
+            "blue": ["sprites/orcbarracks_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/orcbarracks_red.svg"],
+            "blue": ["sprites/orcbarracks_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "PigFarm": {
+    "name": "Pig Farm",
+    "hp": 200,
+    "width": 2,
+    "height": 2,
+    "costGold": 200,
+    "costWood": 200,
+    "produces": [],
+    "food": 4,
+    "buildTime": 300,
+    "spriteW": 64,
+    "spriteH": 64,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/pigfarm_build_red_1.svg"],
+            "blue": ["sprites/pigfarm_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/pigfarm_build_red_2.svg"],
+            "blue": ["sprites/pigfarm_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/pigfarm_build_red_3.svg"],
+            "blue": ["sprites/pigfarm_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/pigfarm_build_red_4.svg"],
+            "blue": ["sprites/pigfarm_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/pigfarm_red.svg"],
+            "blue": ["sprites/pigfarm_blue.svg"]
+          }
+        }
+      ]
+    }
+  },
+  "Beastiary": {
+    "name": "Beastiary",
+    "hp": 500,
+    "width": 3,
+    "height": 3,
+    "costGold": 600,
+    "costWood": 300,
+    "produces": ["Raider"],
+    "food": 0,
+    "buildTime": 500,
+    "spriteW": 96,
+    "spriteH": 96,
+    "sprites": {
+      "build": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/beastiary_build_red_1.svg"],
+            "blue": ["sprites/beastiary_build_blue_1.svg"]
+          }
+        },
+        {
+          "progress": 0.25,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/beastiary_build_red_2.svg"],
+            "blue": ["sprites/beastiary_build_blue_2.svg"]
+          }
+        },
+        {
+          "progress": 0.5,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/beastiary_build_red_3.svg"],
+            "blue": ["sprites/beastiary_build_blue_3.svg"]
+          }
+        },
+        {
+          "progress": 0.75,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/beastiary_build_red_4.svg"],
+            "blue": ["sprites/beastiary_build_blue_4.svg"]
+          }
+        }
+      ],
+      "default": [
+        {
+          "progress": 0,
+          "framerate": 0,
+          "frames": {
+            "red": ["sprites/beastiary_red.svg"],
+            "blue": ["sprites/beastiary_blue.svg"]
+          }
+        }
+      ]
+    }
+  }
+}
